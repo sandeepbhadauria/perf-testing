@@ -20,5 +20,6 @@ export default defineConfig((config: UserConfig) => ({
   server: {
     port: 4000,
     open: './dev.html',
+    allowedHosts: true,
   },
 }));

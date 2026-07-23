@@ -27,7 +27,7 @@ const availableSwarmCharts: Omit<ILineChart<ICharts>, 'charts'>[] = [
       { name: 'RPS', key: 'currentRps' },
       { name: 'Failures/s', key: 'currentFailPerSec' },
     ],
-    colors: ['#00ca5a', '#ff6d6d'],
+    colors: ['#42a5f5', '#ff6d6d'],
   },
   {
     title: 'Response Times (ms)',

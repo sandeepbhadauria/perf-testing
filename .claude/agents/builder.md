@@ -6,6 +6,10 @@ tools:
   - Write
   - Edit
   - Bash
+hooks:
+  SubagentStop:
+    - type: command
+      command: .claude/hooks/tests-pass.sh
 ---
 
 # Builder

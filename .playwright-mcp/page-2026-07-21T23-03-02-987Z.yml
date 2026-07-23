@@ -1,0 +1,37 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - link "Locust" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Locust" [ref=e8]
+        - button "menu" [ref=e15] [cursor=pointer]
+    - main [ref=e18]:
+      - generic [ref=e19]:
+        - tablist [ref=e24]:
+          - tab "Statistics" [selected] [ref=e25] [cursor=pointer]
+          - tab "Charts" [ref=e28] [cursor=pointer]
+          - tab "Failures" [ref=e31] [cursor=pointer]
+          - tab "Exceptions" [ref=e34] [cursor=pointer]
+          - tab "Current Ratio" [ref=e37] [cursor=pointer]
+          - tab "Download Data" [ref=e40] [cursor=pointer]
+          - tab "Logs" [ref=e43] [cursor=pointer]
+        - button [ref=e51] [cursor=pointer]
+        - table [ref=e55]:
+          - rowgroup [ref=e56]:
+            - row [ref=e57]:
+              - columnheader "Type" [ref=e58] [cursor=pointer]
+              - columnheader "Name" [ref=e59] [cursor=pointer]
+              - columnheader "# Requests" [ref=e60] [cursor=pointer]
+              - columnheader "# Fails" [ref=e61] [cursor=pointer]
+              - columnheader "Median (ms)" [ref=e62] [cursor=pointer]
+              - columnheader "95%ile (ms)" [ref=e63] [cursor=pointer]
+              - columnheader "99%ile (ms)" [ref=e64] [cursor=pointer]
+              - columnheader "Average (ms)" [ref=e65] [cursor=pointer]
+              - columnheader "Min (ms)" [ref=e66] [cursor=pointer]
+              - columnheader "Max (ms)" [ref=e67] [cursor=pointer]
+              - columnheader "Average size (bytes)" [ref=e68] [cursor=pointer]
+              - columnheader "Current RPS" [ref=e69] [cursor=pointer]
+              - columnheader "Current Failures/s" [ref=e70] [cursor=pointer]
+          - rowgroup
+  - button "About" [ref=e73] [cursor=pointer]

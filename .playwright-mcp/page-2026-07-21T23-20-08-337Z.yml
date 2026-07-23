@@ -1,0 +1,42 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - link "Locust" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Locust" [ref=e8]
+        - button "menu" [ref=e15] [cursor=pointer]
+    - main [ref=e18]:
+      - generic [ref=e19]:
+        - heading "Start new load test" [level=2] [ref=e20]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - generic [ref=e24]:
+              - text: Number of users (peak concurrency)
+              - generic [ref=e25]: "*"
+            - generic [ref=e26]:
+              - textbox "Number of users (peak concurrency)" [ref=e27]: "1"
+              - group:
+                - generic: Number of users (peak concurrency) *
+          - generic [ref=e28]:
+            - generic [ref=e29]:
+              - text: Ramp up (users started/second)
+              - generic [ref=e30]: "*"
+            - generic [ref=e31]:
+              - textbox "Ramp up (users started/second)" [ref=e32]: "1"
+              - group:
+                - generic: Ramp up (users started/second) *
+          - generic [ref=e33]:
+            - generic [ref=e34]: Host
+            - generic [ref=e35]:
+              - textbox "Host" [ref=e36]: http://127.0.0.1:8089
+              - group:
+                - generic: Host
+          - generic [ref=e37]:
+            - heading [level=3] [ref=e38]:
+              - button [ref=e39] [cursor=pointer]:
+                - paragraph [ref=e41]: Advanced options
+            - generic: Run time (e.g. 20, 20s, 3m, 2h, 1h20m, 3h30m10s, etc.)
+            - generic: Profile
+          - button "Start" [ref=e45] [cursor=pointer]
+  - button "About" [ref=e48] [cursor=pointer]

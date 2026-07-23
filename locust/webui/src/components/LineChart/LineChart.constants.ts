@@ -1,7 +1,7 @@
 export const CHART_THEME = {
   DARK: {
-    textColor: '#b3c3bc',
-    axisColor: '#5b6f66',
+    textColor: '#b3bcc8',
+    axisColor: '#5b667a',
     backgroundColor: '#27272a',
     splitLine: '#4c4c52',
   },

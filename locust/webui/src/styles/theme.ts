@@ -5,10 +5,10 @@ const createTheme = (mode: PaletteMode) =>
     palette: {
       mode,
       primary: {
-        main: '#15803d',
+        main: '#1565c0',
       },
       success: {
-        main: '#00C853',
+        main: '#2196f3',
       },
     },
     components: {

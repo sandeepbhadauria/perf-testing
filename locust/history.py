@@ -130,3 +130,38 @@ class HistoryDB:
                 conn.close()
 
         return run_id
+
+    def list_runs(
+        self,
+        limit: int = 20,
+        offset: int = 0,
+        filter_tags: str | None = None,
+        filter_host: str | None = None,
+    ) -> list[dict]:
+        query = "SELECT run_id, " + ", ".join(_RUNS_COLUMNS) + " FROM runs"
+        conditions: list[str] = []
+        params: list[object] = []
+
+        if filter_tags is not None:
+            conditions.append("tags LIKE ?")
+            params.append(f"%{filter_tags}%")
+
+        if filter_host is not None:
+            conditions.append("host = ?")
+            params.append(filter_host)
+
+        if conditions:
+            query += " WHERE " + " AND ".join(conditions)
+
+        query += " ORDER BY start_time DESC LIMIT ? OFFSET ?"
+        params.extend([limit, offset])
+
+        with self._lock:
+            conn = sqlite3.connect(self.db_path)
+            try:
+                conn.row_factory = sqlite3.Row
+                cursor = conn.execute(query, params)
+                rows = cursor.fetchall()
+                return [dict(row) for row in rows]
+            finally:
+                conn.close()
